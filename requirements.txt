@@ -1,0 +1,26 @@
+# Core
+numpy
+joblib
+
+# Data Processing
+pandas
+pyarrow
+fastparquet
+pyproj
+
+# Machine Learning (For the Baseline)
+scikit-learn
+xgboost
+lightgbm
+
+
+# Visualization & Jupyter
+plotly
+notebook
+ipykernel
+matplotlib
+seaborn
+
+# l0cation
+geopandas
+fiona

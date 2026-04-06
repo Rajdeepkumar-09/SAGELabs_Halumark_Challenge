@@ -1,0 +1,28 @@
+# ── Data (too large for git) ──
+data_shift/raw/
+data_shift/processed/
+
+# ── Python ──
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ── IDE ──
+.vscode/
+.idea/
+
+# ── ML artifacts ──
+catboost_info/
+notebooks_shift/catboost_info/
+
+# ── OS junk ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Jupyter checkpoints ──
+.ipynb_checkpoints/
