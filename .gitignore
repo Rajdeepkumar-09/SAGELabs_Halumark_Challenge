@@ -1,6 +1,7 @@
-# ── Data (too large for git) ──
-data_shift/raw/
-data_shift/processed/
+# ── Raw data (too large for git) ──
+data_shift/raw/telemetry_*.parquet
+data_shift/raw/sample_telemetry.csv
+data_shift/raw/*.gpkg
 
 # ── Python ──
 venv/

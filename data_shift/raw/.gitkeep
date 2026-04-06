@@ -1,0 +1,3 @@
+# This folder should contain the raw data files downloaded from Kaggle.
+# See README.md for instructions.
+# The large telemetry parquet files are not tracked by git.
